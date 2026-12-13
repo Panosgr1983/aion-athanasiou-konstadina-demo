@@ -1,0 +1,114 @@
+[
+ {
+  "slot": "hero-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-ODM_VsTM2QQ.jpg",
+  "credit": "Photo by Bermix Studio on Unsplash",
+  "alt": "a woman in a white lab coat pointing at something"
+ },
+ {
+  "slot": "people-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-hyhcjQMJZQ4.jpg",
+  "credit": "Photo by Fotos on Unsplash",
+  "alt": "a man with a beard and mustache"
+ },
+ {
+  "slot": "people-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-kp_2iASJPvI.jpg",
+  "credit": "Photo by Usman Yousaf on Unsplash",
+  "alt": "man in blue dress shirt wearing black framed eyeglasses"
+ },
+ {
+  "slot": "svc-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-7-l5EL7YHI4.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor consults with patient in modern office"
+ },
+ {
+  "slot": "hero-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-0geEiqWD2G0.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor examines child with stethoscope in clinic"
+ },
+ {
+  "slot": "hero-3",
+  "source": "pool",
+  "rel": "health/health-p06.jpg",
+  "credit": "Unsplash pool",
+  "alt": "Medical Examination Room"
+ },
+ {
+  "slot": "bio",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-K9DZz7B8sCU.jpg",
+  "credit": "Photo by Deliberate Directions on Unsplash",
+  "alt": "An empty, modern office with a desk and window"
+ },
+ {
+  "slot": "svc-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-XjpH81N6rDc.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Doctor writing notes while patient sits opposite"
+ },
+ {
+  "slot": "svc-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-fsxMTe6hMUM.jpg",
+  "credit": "Photo by Stephen Andrews on Unsplash",
+  "alt": "white laptop computer turned on displaying 8 00"
+ },
+ {
+  "slot": "people-3",
+  "source": "pool",
+  "rel": "health/health-p04.jpg",
+  "credit": "Unsplash pool",
+  "alt": "κλινική συζήτηση"
+ },
+ {
+  "slot": "gallery-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-Pk-KuizxQv8.jpg",
+  "credit": "Photo by Tasha Kostyuk on Unsplash",
+  "alt": "Empty hospital corridor with benches and doors"
+ },
+ {
+  "slot": "gallery-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-HGiYag5IjXw.jpg",
+  "credit": "Photo by Vitaly Gariev on Unsplash",
+  "alt": "Smiling doctor wearing glasses and stethoscope in office"
+ },
+ {
+  "slot": "gallery-3",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-qirAdSck9bQ.jpg",
+  "credit": "Photo by Hush Naidoo Jade Photography on Unsplash",
+  "alt": "man in black suit jacket holding woman in red sweater"
+ },
+ {
+  "slot": "detail-1",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-J0benOYAPbw.jpg",
+  "credit": "Photo by Mufid Majnun on Unsplash",
+  "alt": "a person with a blood pressure meter on a table"
+ },
+ {
+  "slot": "detail-2",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-ieDXimQcLeM.jpg",
+  "credit": "Photo by Deliberate Directions on Unsplash",
+  "alt": "Modern office space with a desk, computer and decor"
+ },
+ {
+  "slot": "contact",
+  "source": "unsplash",
+  "rel": "cache/health/health-u-EQ9VkrGpoxw.jpg",
+  "credit": "Photo by jason hu on Unsplash",
+  "alt": "A community health service office with wooden shelving units and a red banner on the wall"
+ }
+]
